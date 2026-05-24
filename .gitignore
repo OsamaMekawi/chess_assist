@@ -1,0 +1,10 @@
+node_modules/
+dist/
+out/
+*.log
+npm-debug.log*
+.env
+__pycache__/
+*.pyc
+*.pyo
+/tmp/chess_screen.png

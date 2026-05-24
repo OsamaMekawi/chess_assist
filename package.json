@@ -1,0 +1,15 @@
+{
+  "name": "chess-assistant",
+  "version": "1.0.0",
+  "description": "Linux desktop overlay that scans your browser chess board and suggests best moves via Stockfish",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --enable-features=ScreenCaptureKitPickerScreen 2>/dev/null",
+    "dev": "electron . --dev --enable-features=ScreenCaptureKitPickerScreen"
+  },
+  "dependencies": {
+    "electron": "^28.0.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {}
+}
